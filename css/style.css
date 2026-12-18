@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header,
+.site-footer {
+  width: min(100% - 3rem, 68rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  min-height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header nav a {
+  text-decoration: none;
+}
+
+.site-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main {
+  flex: 1;
+}
+
+.hero {
+  padding: clamp(5rem, 16vw, 10rem) 1.5rem;
+  text-align: center;
+  background: #e9edff;
+}
+
+.hero > *,
+.about {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+.eyebrow {
+  color: #4355b9;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin-block: 0.75rem;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.05;
+}
+
+.hero > p:not(.eyebrow),
+.about p {
+  color: #4a5368;
+  line-height: 1.7;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  color: #fff;
+  background: #4355b9;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #33439c;
+}
+
+.button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #e08b36;
+  outline-offset: 3px;
+}
+
+.about {
+  padding: 4rem 1.5rem;
+}
+
+.site-footer {
+  padding-block: 1.5rem;
+  border-top: 1px solid #dfe3ed;
+  color: #4a5368;
+  font-size: 0.875rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
